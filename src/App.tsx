@@ -1,13 +1,28 @@
+type Props = {
+  name: string,
+  age: number
+}
 
+const Header = ({ name, age }: Props) => {
 
-function App() {
-  
   return (
     <>
-  <h1>hello world!</h1>    
-      
+      <h1>Hello {name.slice(0, 1).toUpperCase() + name.slice(1,)}! You're { age} years old</h1>
     </>
   )
 }
 
-export default App
+
+const App = () => {
+  let name: string = 'sathish';
+  let age: number = 35;
+
+  return (
+    <>
+      <Header name={name} age={age} />
+    </>
+  )
+}
+
+export default App;
+
